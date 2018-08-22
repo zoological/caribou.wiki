@@ -57,5 +57,5 @@ running the SECC code:
 ```bash
 me@linux-machine: cd rise-v2g/RISE-V2G-SECC/target
 # do not forget also to check SECCConfig.properties file for the correct network.interface setting
-me@linux-machine: java
+me@linux-machine: java -jar rise-v2g-secc-1.1.4-SNAPSHOT.jar
 ```
