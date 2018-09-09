@@ -24,5 +24,6 @@ waiting for reboot ... OK
 ```
 
 ## LPC1758 MCU
-the microcontroller on the board which implements the network stack.
+the microcontroller on the board which implements the network stack. check the readme at https://github.com/devolo/dlan-greenphy-sdk
 
+to program software on the LPC you need the MCUXpresso IDE (it is free software) from NXP and a JTAG-device for programming the flash.
