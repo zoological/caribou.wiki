@@ -7,10 +7,12 @@
 | CPO | the charge point operator installs and operates charging infrastructure |
 | eMSP | electric mobility service provider |
 | EV | electric vehicle |
+| EVCC | electric vehicle communication controller |
 | EVSE | electric vehicle supply equipment or simply a charging station |
 | MO | mobility operator, same as eMSP |
 | PE | protective earth. ground wire in the charging cable |
 | PP | proximity pilot. signalling wire in the charging cable. the resistance between PP and PE indicates the maximum allowed current of the cable.<br>1500 Ω = 13 A<br>680 Ω = 20 A<br>220 Ω = 32 A<br>100 Ω = 63 A |
+| SECC | supply equipment communication controller |
 
 # standards
 | standard | description |
