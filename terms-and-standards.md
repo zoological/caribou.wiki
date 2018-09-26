@@ -11,8 +11,10 @@
 | EVSE | electric vehicle supply equipment or simply a charging station |
 | MO | mobility operator, same as eMSP |
 | PE | protective earth. ground wire in the charging cable |
+| PEV | plugin electric vehicle |
 | PP | proximity pilot. signalling wire in the charging cable. the resistance between PP and PE indicates the maximum allowed current of the cable.<br>1500 Ω = 13 A<br>680 Ω = 20 A<br>220 Ω = 32 A<br>100 Ω = 63 A |
 | SECC | supply equipment communication controller |
+| SLAC | signal level attentuation characterization enables a station to measure the signal level of its transmission at other stations in the network. it is designed for automotive applications where there are multiple plug-in vehicle (PEVs) and electric vehicle supply equipment on the network. the PEV signal level is measured at multiple EVSEs to determine which EVSE the PEV is actually plugged into. the process leading to this determination is called "Green PHY PEV-EVSE Association" (GreenPPEA). (copied from https://github.com/qca/open-plc-utils/blob/master/slac/evse.1) |
 
 # standards
 | standard | description |
