@@ -1,4 +1,4 @@
-this page should give a high-level overview of the features required for the caribou board to enable an electric vehicle to charge dc and ac current. (see also [[terms and standards|terms-and-standards]]
+this page should give a high-level overview of the features required for the caribou board to enable an electric vehicle to charge dc and ac current. (see also [[terms and standards|terms-and-standards]])
 
 # hardware
 
