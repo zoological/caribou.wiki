@@ -1,5 +1,5 @@
 # terms
-| Term | Description |
+| term | description |
 | --- | --- |
 | CCS | combined charging system. common name for one of the EV charging standards. allows one combined socket for dc and ac plugs. communication is performed through powerline. this is currently the most popular type for european car manufacturers. |
 | CHAdeMO | another dc charging standard originating from japan. uses CAN for communication between EV and EVSE. |
@@ -13,7 +13,7 @@
 | PP | proximity pilot. signalling wire in the charging cable. the resistance between PP and PE indicates the maximum allowed current of the cable.<br>1500 Ω = 13 A<br>680 Ω = 20 A<br>220 Ω = 32 A<br>100 Ω = 63 A |
 
 # standards
-| Standard | Description |
+| standard | description |
 | --- | --- |
 | IEC 62196 | standard describing charging modes and plug types |
 | ISO 15118 | standard describing dc charging |
